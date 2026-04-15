@@ -1,0 +1,92 @@
+body {
+    margin: 0;
+    padding: 0;
+    outline: none;
+    background: #E8E6DA;
+    font-family: 'Oswald', sans-serif;
+}
+
+.head-banner{
+    background-color:#b3b899;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 8px;
+    outline: none;
+    height: 50px;
+}
+
+.buttons { 
+    padding-right: 35px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border: none;
+}
+.hero-section{ 
+    display: flex;
+    padding-top: 40px;
+    align-items: center;
+    justify-content: center;
+    gap: 45px;
+}
+.btns{
+    display: flex;
+    gap: 8px;
+    margin-top: 40px;
+}
+
+h4 {
+    border: 1px solid black;
+    padding-left: 120px;
+    border: none;
+    align-items: center;
+}
+img{
+    width:380px;
+    height:250px;
+}
+.side-section{
+    max-width: 500px;
+}
+
+#aboutme, #work {
+    border-radius: 15px ;
+    border: 1px solid black;
+    gap: 10px;
+    white-space: nowrap;
+    pad: 10px 20px;
+    padding: 5px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Space Mono', monospace;
+} 
+
+#aboutme{
+    background: #6B6B4E;
+}
+
+#work {
+    background: #E8E6DA;
+    border:1px solid ;
+}
+
+
+#home, #about, #case-studies {
+    border: none;
+    background-color: #b3b89909;
+    color: #2D2D1F;
+    font-family: 'Space Mono', monospace;
+}
+.highlight {
+    color:#3d4729;
+}
+
+p {
+    font-family: 'Space Mono', monospace;
+}
+
+
+
+
